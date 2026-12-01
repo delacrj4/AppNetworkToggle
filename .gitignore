@@ -1,0 +1,28 @@
+# Visual Studio and user-specific settings
+.vs/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.pubxml.user
+
+# Build, test, and release output
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Pp]ublish/
+TestResults/
+*.pdb
+*.zip
+
+# Local app settings and secrets
+apps.json
+apps.json.tmp
+.env
+.env.*
+*.pfx
+*.p12
+
+# Locally published executables
+AppNetworkToggle*.exe
